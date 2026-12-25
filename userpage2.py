@@ -1,6 +1,6 @@
 import csv
 
-file = 'FullDatafor2024.csv'  # The data file being used
+file = 'FullDataFor2024.csv'  # The data file being used
 
 # MP Class Definition
 class MP:
@@ -227,7 +227,7 @@ def constituency_menu(constituencies):
 # Main Menu Function
 def main_menu(mps, constituencies):
     while True:
-        print("\nWelcome User! \nHere is the data for the UK June 2024 Elections.\nYou can analyze this data using the options below.")
+        print("\nWelcome User! \nHere is the data for the UK July 2024 Elections.\nYou can analyze this data using the options below.")
         print("\nEnter using the numbers beside the following options:")
         print("1. View Your MPs.")
         print("2. Display Constituency Information.")
